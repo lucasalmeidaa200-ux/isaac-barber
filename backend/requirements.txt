@@ -1,0 +1,10 @@
+# Bibliotecas usadas pelo back-end (instale com: pip install -r requirements.txt)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+psycopg[binary,pool]>=3.2
+bcrypt>=4.2
+PyJWT>=2.9
+python-dotenv>=1.0
+pydantic[email]>=2.8
+# Fusos horários (necessário no Windows para o horário de São Paulo)
+tzdata>=2024.1
