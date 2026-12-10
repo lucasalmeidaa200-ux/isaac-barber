@@ -1,0 +1,15 @@
+# Segredos (NUNCA enviar para o GitHub)
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node (se for usado no futuro)
+node_modules/
+
+# Editor e sistema
+.vscode/
+.DS_Store
+Thumbs.db
